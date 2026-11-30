@@ -3,14 +3,6 @@
   "known_slots": [],
   "checks": [
     {
-      "ts": "2026-11-29T07:51:31.529874+00:00",
-      "status": "error",
-      "slot_count": 0,
-      "new_count": 0,
-      "weeks_scanned": 0,
-      "detail": "TransientError: Timeout abriendo https://appointment.bmeia.gv.at/?Office=buenos-aires: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://appointment.bmeia.gv.at/?Office=buenos-aires\", waiting until \"networkidle\"\n"
-    },
-    {
       "ts": "2026-11-29T16:40:44.302472+00:00",
       "status": "ok",
       "slot_count": 0,
@@ -30,15 +22,24 @@
       "slot_count": 0,
       "new_count": 0,
       "weeks_scanned": 3
+    },
+    {
+      "ts": "2026-11-30T15:09:20.737414+00:00",
+      "status": "error",
+      "slot_count": 0,
+      "new_count": 0,
+      "weeks_scanned": 0,
+      "detail": "TransientError: Timeout abriendo https://appointment.bmeia.gv.at/?Office=buenos-aires: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://appointment.bmeia.gv.at/?Office=buenos-aires\", waiting until \"networkidle\"\n"
     }
   ],
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "last_check": {
-    "ts": "2026-11-30T03:59:48.347133+00:00",
-    "status": "ok",
+    "ts": "2026-11-30T15:09:20.737414+00:00",
+    "status": "error",
     "slot_count": 0,
     "new_count": 0,
-    "weeks_scanned": 3
+    "weeks_scanned": 0,
+    "detail": "TransientError: Timeout abriendo https://appointment.bmeia.gv.at/?Office=buenos-aires: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://appointment.bmeia.gv.at/?Office=buenos-aires\", waiting until \"networkidle\"\n"
   },
   "last_success": {
     "ts": "2026-11-30T03:59:48.347133+00:00",
@@ -47,7 +48,7 @@
     "new_count": 0,
     "weeks_scanned": 3
   },
-  "last_heartbeat_date": "2026-11-29",
+  "last_heartbeat_date": "2026-11-30",
   "last_structure_alert": "2026-08-07T11:42:33.771880+00:00",
   "last_failure_alert": "2026-09-08T02:44:16.237988+00:00",
   "halted": false,
