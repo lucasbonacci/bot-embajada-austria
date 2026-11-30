@@ -3,14 +3,6 @@
   "known_slots": [],
   "checks": [
     {
-      "ts": "2026-11-29T00:14:19.778766+00:00",
-      "status": "error",
-      "slot_count": 0,
-      "new_count": 0,
-      "weeks_scanned": 0,
-      "detail": "TransientError: Timeout abriendo https://appointment.bmeia.gv.at/?Office=buenos-aires: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://appointment.bmeia.gv.at/?Office=buenos-aires\", waiting until \"networkidle\"\n"
-    },
-    {
       "ts": "2026-11-29T07:51:31.529874+00:00",
       "status": "error",
       "slot_count": 0,
@@ -31,18 +23,25 @@
       "slot_count": 0,
       "new_count": 0,
       "weeks_scanned": 3
+    },
+    {
+      "ts": "2026-11-30T03:59:48.347133+00:00",
+      "status": "ok",
+      "slot_count": 0,
+      "new_count": 0,
+      "weeks_scanned": 3
     }
   ],
   "consecutive_failures": 0,
   "last_check": {
-    "ts": "2026-11-29T22:58:25.332208+00:00",
+    "ts": "2026-11-30T03:59:48.347133+00:00",
     "status": "ok",
     "slot_count": 0,
     "new_count": 0,
     "weeks_scanned": 3
   },
   "last_success": {
-    "ts": "2026-11-29T22:58:25.332208+00:00",
+    "ts": "2026-11-30T03:59:48.347133+00:00",
     "status": "ok",
     "slot_count": 0,
     "new_count": 0,
