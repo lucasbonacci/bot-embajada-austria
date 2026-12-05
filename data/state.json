@@ -3,14 +3,6 @@
   "known_slots": [],
   "checks": [
     {
-      "ts": "2026-12-04T11:40:00.678359+00:00",
-      "status": "error",
-      "slot_count": 0,
-      "new_count": 0,
-      "weeks_scanned": 0,
-      "detail": "TransientError: Timeout abriendo https://appointment.bmeia.gv.at/?Office=buenos-aires: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://appointment.bmeia.gv.at/?Office=buenos-aires\", waiting until \"networkidle\"\n"
-    },
-    {
       "ts": "2026-12-04T20:17:03.203308+00:00",
       "status": "error",
       "slot_count": 0,
@@ -32,25 +24,31 @@
       "new_count": 0,
       "weeks_scanned": 0,
       "detail": "TransientError: Timeout abriendo https://appointment.bmeia.gv.at/?Office=buenos-aires: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://appointment.bmeia.gv.at/?Office=buenos-aires\", waiting until \"networkidle\"\n"
+    },
+    {
+      "ts": "2026-12-05T19:26:57.519063+00:00",
+      "status": "ok",
+      "slot_count": 0,
+      "new_count": 0,
+      "weeks_scanned": 2
     }
   ],
-  "consecutive_failures": 1,
+  "consecutive_failures": 0,
   "last_check": {
-    "ts": "2026-12-05T11:30:03.064704+00:00",
-    "status": "error",
-    "slot_count": 0,
-    "new_count": 0,
-    "weeks_scanned": 0,
-    "detail": "TransientError: Timeout abriendo https://appointment.bmeia.gv.at/?Office=buenos-aires: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://appointment.bmeia.gv.at/?Office=buenos-aires\", waiting until \"networkidle\"\n"
-  },
-  "last_success": {
-    "ts": "2026-12-05T02:34:10.232473+00:00",
+    "ts": "2026-12-05T19:26:57.519063+00:00",
     "status": "ok",
     "slot_count": 0,
     "new_count": 0,
     "weeks_scanned": 2
   },
-  "last_heartbeat_date": "2026-12-04",
+  "last_success": {
+    "ts": "2026-12-05T19:26:57.519063+00:00",
+    "status": "ok",
+    "slot_count": 0,
+    "new_count": 0,
+    "weeks_scanned": 2
+  },
+  "last_heartbeat_date": "2026-12-05",
   "last_structure_alert": "2026-08-07T11:42:33.771880+00:00",
   "last_failure_alert": "2026-09-08T02:44:16.237988+00:00",
   "halted": false,
