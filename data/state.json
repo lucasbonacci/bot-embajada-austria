@@ -30,18 +30,25 @@
       "slot_count": 0,
       "new_count": 0,
       "weeks_scanned": 1
+    },
+    {
+      "ts": "2026-12-17T22:39:28.861801+00:00",
+      "status": "ok",
+      "slot_count": 0,
+      "new_count": 0,
+      "weeks_scanned": 1
     }
   ],
   "consecutive_failures": 0,
   "last_check": {
-    "ts": "2026-12-17T18:50:14.859931+00:00",
+    "ts": "2026-12-17T22:39:28.861801+00:00",
     "status": "ok",
     "slot_count": 0,
     "new_count": 0,
     "weeks_scanned": 1
   },
   "last_success": {
-    "ts": "2026-12-17T18:50:14.859931+00:00",
+    "ts": "2026-12-17T22:39:28.861801+00:00",
     "status": "ok",
     "slot_count": 0,
     "new_count": 0,
