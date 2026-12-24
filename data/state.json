@@ -3,13 +3,6 @@
   "known_slots": [],
   "checks": [
     {
-      "ts": "2026-12-23T01:56:27.700428+00:00",
-      "status": "ok",
-      "slot_count": 0,
-      "new_count": 0,
-      "weeks_scanned": 0
-    },
-    {
       "ts": "2026-12-23T08:16:32.277338+00:00",
       "status": "ok",
       "slot_count": 0,
@@ -36,18 +29,25 @@
       "slot_count": 0,
       "new_count": 0,
       "weeks_scanned": 0
+    },
+    {
+      "ts": "2026-12-24T07:40:04.265485+00:00",
+      "status": "ok",
+      "slot_count": 0,
+      "new_count": 0,
+      "weeks_scanned": 0
     }
   ],
   "consecutive_failures": 0,
   "last_check": {
-    "ts": "2026-12-24T01:18:41.538603+00:00",
+    "ts": "2026-12-24T07:40:04.265485+00:00",
     "status": "ok",
     "slot_count": 0,
     "new_count": 0,
     "weeks_scanned": 0
   },
   "last_success": {
-    "ts": "2026-12-24T01:18:41.538603+00:00",
+    "ts": "2026-12-24T07:40:04.265485+00:00",
     "status": "ok",
     "slot_count": 0,
     "new_count": 0,
